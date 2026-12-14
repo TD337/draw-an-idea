@@ -1,0 +1,521 @@
+{
+  "language": "es",
+  "categories": {
+    "form": {
+      "label": "Haz",
+      "cards": [
+        {
+          "id": "single-html-tool",
+          "text": "Haz una herramienta pequeña que quepa en un solo archivo HTML"
+        },
+        {
+          "id": "browser-page",
+          "text": "Haz una página web pequeña que se abra directamente en el navegador"
+        },
+        {
+          "id": "mobile-page",
+          "text": "Haz una página pequeña que se maneje bien en el móvil"
+        },
+        {
+          "id": "browser-game",
+          "text": "Haz un pequeño juego para el navegador"
+        },
+        {
+          "id": "random-picker",
+          "text": "Haz un selector aleatorio"
+        },
+        {
+          "id": "habit-tracker",
+          "text": "Haz un registro de hábitos"
+        },
+        {
+          "id": "timer-page",
+          "text": "Haz un temporizador o una cuenta atrás"
+        },
+        {
+          "id": "budget-tool",
+          "text": "Haz una pequeña herramienta de gastos o presupuesto"
+        },
+        {
+          "id": "todo-page",
+          "text": "Haz una página de lista de tareas"
+        },
+        {
+          "id": "flashcards",
+          "text": "Haz una página de tarjetas de estudio"
+        },
+        {
+          "id": "quiz-game",
+          "text": "Haz un juego de preguntas"
+        },
+        {
+          "id": "group-picker",
+          "text": "Haz una herramienta para grupos aleatorios, sorteos o lista de asistencia"
+        },
+        {
+          "id": "portfolio-page",
+          "text": "Haz una página personal de portafolio que se pueda recorrer"
+        },
+        {
+          "id": "card-generator",
+          "text": "Haz un generador de tarjetas"
+        },
+        {
+          "id": "text-tool",
+          "text": "Haz una herramienta de estadísticas o formato de texto"
+        },
+        {
+          "id": "chart-page",
+          "text": "Haz un gráfico o un panel de progreso"
+        },
+        {
+          "id": "searchable-list",
+          "text": "Haz una página de lista con búsqueda y filtros"
+        },
+        {
+          "id": "template-generator",
+          "text": "Haz un generador de plantillas"
+        },
+        {
+          "id": "local-notebook",
+          "text": "Haz un cuaderno local minimalista"
+        },
+        {
+          "id": "offline-tool",
+          "text": "Haz una pequeña herramienta web que funcione sin conexión"
+        },
+        {
+          "id": "calculator",
+          "text": "Haz una calculadora sencilla o un conversor de unidades"
+        },
+        {
+          "id": "study-planner",
+          "text": "Haz un plan de estudio o un horario de clases"
+        },
+        {
+          "id": "decision-helper",
+          "text": "Haz una página que ayude a tomar decisiones"
+        },
+        {
+          "id": "mood-calendar",
+          "text": "Haz un calendario de ánimo"
+        },
+        {
+          "id": "doodle-board",
+          "text": "Haz una página de dibujo o pizarra en blanco"
+        },
+        {
+          "id": "soundboard",
+          "text": "Haz una página de botones con sonidos"
+        },
+        {
+          "id": "markdown-preview",
+          "text": "Haz una página de vista previa de Markdown"
+        },
+        {
+          "id": "interactive-story",
+          "text": "Haz una historia interactiva o aventura de texto"
+        },
+        {
+          "id": "step-explainer",
+          "text": "Haz una página interactiva que explique una idea pequeña paso a paso"
+        },
+        {
+          "id": "scoreboard",
+          "text": "Haz un marcador de puntos para un grupo"
+        },
+        {
+          "id": "drag-list",
+          "text": "Haz una lista que se pueda reordenar arrastrando"
+        },
+        {
+          "id": "share-link",
+          "text": "Haz una página que pueda compartir su resultado con un enlace"
+        }
+      ]
+    },
+    "spark": {
+      "label": "Problema",
+      "cards": [
+        {
+          "id": "messy-desktop",
+          "text": "nunca encuentro los archivos de mi escritorio"
+        },
+        {
+          "id": "club-signup",
+          "text": "siempre me lío con las inscripciones del club"
+        },
+        {
+          "id": "vocabulary-habit",
+          "text": "nunca consigo mantener el hábito de estudiar vocabulario"
+        },
+        {
+          "id": "what-to-eat",
+          "text": "nunca sé qué comer"
+        },
+        {
+          "id": "notes-never-reviewed",
+          "text": "mis apuntes de clase nunca los vuelvo a mirar"
+        },
+        {
+          "id": "homework-last-night",
+          "text": "siempre dejo los deberes para la última noche"
+        },
+        {
+          "id": "class-schedule",
+          "text": "nunca me acuerdo de dónde son mis clases"
+        },
+        {
+          "id": "group-project-time",
+          "text": "nuestro grupo nunca encuentra un buen momento para quedar"
+        },
+        {
+          "id": "pocket-money",
+          "text": "mi paga desaparece sin que me dé cuenta"
+        },
+        {
+          "id": "forget-books",
+          "text": "se me olvidan los libros a los dos días de terminarlos"
+        },
+        {
+          "id": "forget-water",
+          "text": "paso días enteros sin acordarme de beber agua"
+        },
+        {
+          "id": "presentation-blank",
+          "text": "me quedo en blanco con la primera diapositiva de una presentación"
+        },
+        {
+          "id": "always-forget-things",
+          "text": "siempre salgo de casa sin algo que necesito"
+        },
+        {
+          "id": "weekly-review",
+          "text": "nunca sé qué escribir en mi repaso semanal"
+        },
+        {
+          "id": "weekend-plans",
+          "text": "mis amigos y yo nunca decidimos adónde ir el fin de semana"
+        },
+        {
+          "id": "phone-scrolling",
+          "text": "cojo el móvil en cuanto tengo un rato libre"
+        },
+        {
+          "id": "skill-start",
+          "text": "quiero aprender una habilidad nueva pero no sé por dónde empezar"
+        },
+        {
+          "id": "gift-idea",
+          "text": "quiero hacer un regalo a un amigo pero no tengo ni idea"
+        },
+        {
+          "id": "room-tidy",
+          "text": "quiero ordenar mi habitación pero no sé por dónde empezar"
+        },
+        {
+          "id": "group-notes",
+          "text": "nadie apunta nunca lo que decidimos en grupo"
+        },
+        {
+          "id": "wake-up-early",
+          "text": "quiero madrugar pero siempre apago la alarma y sigo durmiendo"
+        },
+        {
+          "id": "personal-homepage",
+          "text": "quiero una página personal pero no sé programar"
+        },
+        {
+          "id": "photo-overload",
+          "text": "mi móvil está lleno de fotos que nunca encuentro"
+        },
+        {
+          "id": "exam-focus",
+          "text": "no sé qué es lo importante cuando repaso"
+        },
+        {
+          "id": "writing-start",
+          "text": "no consigo arrancar la primera frase de una redacción"
+        },
+        {
+          "id": "explain-tech-to-family",
+          "text": "no consigo explicar a mi familia las funciones del móvil"
+        },
+        {
+          "id": "duty-roster",
+          "text": "nadie en clase mira el calendario de tareas"
+        },
+        {
+          "id": "mood-tracking",
+          "text": "cuando me siento mal no sé decir por qué"
+        },
+        {
+          "id": "too-many-plans",
+          "text": "hago mil planes y no termino ninguno"
+        },
+        {
+          "id": "places-visited",
+          "text": "quiero recordar los sitios donde he estado pero se me olvidan"
+        },
+        {
+          "id": "anonymous-questions",
+          "text": "en clase hay gente que no se atreve a preguntar en voz alta"
+        },
+        {
+          "id": "exercise-motivation",
+          "text": "quiero hacer ejercicio pero siempre encuentro una excusa"
+        },
+        {
+          "id": "countdown-pressure",
+          "text": "los exámenes se acercan pero yo sigo pensando que hay tiempo de sobra"
+        },
+        {
+          "id": "study-materials",
+          "text": "acumulo apuntes de cursos online y no encuentro lo importante"
+        },
+        {
+          "id": "stage-fright",
+          "text": "los nervios me hacen olvidar el texto al exponer"
+        },
+        {
+          "id": "saved-quotes",
+          "text": "guardo frases que me gustan por todas partes y nunca las vuelvo a leer"
+        },
+        {
+          "id": "no-study-flow",
+          "text": "tardo un montón en ponerme a estudiar cada vez"
+        },
+        {
+          "id": "birthday-surprise",
+          "text": "quiero preparar una sorpresa de cumpleaños para mi familia pero no sé cómo"
+        },
+        {
+          "id": "takeout-spending",
+          "text": "mis gastos en comida a domicilio no dejan de subir"
+        },
+        {
+          "id": "revision-plan",
+          "text": "hago planes de repaso que nunca sigo"
+        }
+      ]
+    },
+    "constraint": {
+      "label": "Regla",
+      "cards": [
+        {
+          "id": "one-html-file",
+          "text": "Usa un solo archivo HTML que se abra con doble clic"
+        },
+        {
+          "id": "no-libraries",
+          "text": "No instales ninguna biblioteca ni framework externo"
+        },
+        {
+          "id": "local-storage-only",
+          "text": "Guarda los datos solo en el navegador, sin base de datos"
+        },
+        {
+          "id": "data-stays-local",
+          "text": "Todos los datos se quedan en el dispositivo, sin subirlos"
+        },
+        {
+          "id": "three-sections-max",
+          "text": "Usa como máximo tres pantallas o secciones"
+        },
+        {
+          "id": "one-core-feature",
+          "text": "Haz solo una función principal y descarta las demás ideas"
+        },
+        {
+          "id": "works-on-phone",
+          "text": "Tiene que funcionar bien en el móvil"
+        },
+        {
+          "id": "one-main-button",
+          "text": "Incluye un botón que complete toda la acción principal"
+        },
+        {
+          "id": "one-click-reset",
+          "text": "Incluye un botón para borrar o reiniciar todo con un clic"
+        },
+        {
+          "id": "offline-first",
+          "text": "Debe abrirse y funcionar sin conexión a internet"
+        },
+        {
+          "id": "under-200-lines",
+          "text": "Mantén todo el proyecto en menos de 200 líneas de código"
+        },
+        {
+          "id": "no-image-assets",
+          "text": "No uses archivos de imagen: solo texto, color y emoji"
+        },
+        {
+          "id": "sample-data",
+          "text": "Muestra datos de ejemplo al abrir para que se entienda al instante"
+        },
+        {
+          "id": "empty-state",
+          "text": "Cuando no haya datos, di claramente qué hacer después"
+        },
+        {
+          "id": "enter-shortcut",
+          "text": "La acción principal debe funcionar al pulsar Enter"
+        },
+        {
+          "id": "copy-or-download",
+          "text": "Incluye una forma de copiar o descargar el resultado"
+        },
+        {
+          "id": "no-login",
+          "text": "Sin inicio de sesión ni registro"
+        },
+        {
+          "id": "first-use-fast",
+          "text": "Una persona nueva debe completar su primera acción en menos de 30 segundos"
+        },
+        {
+          "id": "delightful-detail",
+          "text": "Añade un pequeño detalle que haga sonreír"
+        },
+        {
+          "id": "projector-friendly",
+          "text": "Debe verse bien en un proyector de clase o de reunión"
+        },
+        {
+          "id": "one-sentence-pitch",
+          "text": "Debe poder explicarse a un amigo en una sola frase"
+        },
+        {
+          "id": "bilingual-interface",
+          "text": "La interfaz debe estar en español y en inglés"
+        },
+        {
+          "id": "one-screen-controls",
+          "text": "Todos los botones en una sola pantalla, sin cambiar de página"
+        },
+        {
+          "id": "progress-indicator",
+          "text": "Muestra una barra de progreso, porcentaje o cantidad restante"
+        },
+        {
+          "id": "undo",
+          "text": "Incluye la opción de deshacer la última acción"
+        },
+        {
+          "id": "remember-input",
+          "text": "Recuerda lo último que escribió la persona usuaria"
+        },
+        {
+          "id": "max-three-inputs",
+          "text": "Pide como máximo tres campos de entrada"
+        },
+        {
+          "id": "no-api-key",
+          "text": "La función principal debe funcionar sin ninguna clave API"
+        },
+        {
+          "id": "free-tools-only",
+          "text": "Usa solo herramientas y servicios gratuitos"
+        },
+        {
+          "id": "three-different-approaches",
+          "text": "Piensa en tres enfoques distintos antes de elegir tu favorito"
+        },
+        {
+          "id": "three-word-name",
+          "text": "Ponle al proyecto un nombre de tres palabras como máximo"
+        },
+        {
+          "id": "one-accent-color",
+          "text": "Elige un solo color principal y deja que los demás sean secundarios"
+        },
+        {
+          "id": "no-popups",
+          "text": "Sin ventanas emergentes ni interrupciones modales"
+        },
+        {
+          "id": "live-preview",
+          "text": "Actualiza el resultado al instante cuando cambie la entrada"
+        },
+        {
+          "id": "random-button",
+          "text": "Incluye un botón aleatorio que pueda sorprender"
+        },
+        {
+          "id": "keyboard-only",
+          "text": "La acción principal debe poder hacerse solo con el teclado"
+        },
+        {
+          "id": "big-buttons",
+          "text": "Los botones y el texto deben ser lo bastante grandes para usarlos en el móvil sin ampliar"
+        },
+        {
+          "id": "fun-first-open",
+          "text": "Al abrir por primera vez, muestra un botón principal evidente que dé ganas de pulsar"
+        },
+        {
+          "id": "name-tagline-input",
+          "text": "Deja que la persona escriba un nombre o título y lo vea aparecer al instante en el resultado"
+        },
+        {
+          "id": "no-scroll-blank",
+          "text": "Sin grandes huecos en la primera pantalla: muestra la función principal de inmediato"
+        }
+      ]
+    },
+    "time": {
+      "label": "Tiempo",
+      "cards": [
+        {
+          "id": "15-min",
+          "text": "15 min",
+          "note": "Primero un pequeño experimento",
+          "minutes": 15
+        },
+        {
+          "id": "30-min",
+          "text": "30 min",
+          "note": "Un pequeño prototipo",
+          "minutes": 30
+        },
+        {
+          "id": "45-min",
+          "text": "45 min",
+          "note": "Un sprint de concentración",
+          "minutes": 45
+        },
+        {
+          "id": "60-min",
+          "text": "60 min",
+          "note": "Primera versión que funcione",
+          "minutes": 60
+        },
+        {
+          "id": "90-min",
+          "text": "90 min",
+          "note": "Una sesión completa",
+          "minutes": 90
+        },
+        {
+          "id": "120-min",
+          "text": "120 min",
+          "note": "Un miniproyecto de dos horas",
+          "minutes": 120
+        },
+        {
+          "id": "180-min",
+          "text": "180 min",
+          "note": "Un proyecto de media jornada",
+          "minutes": 180
+        },
+        {
+          "id": "unlimited",
+          "text": "Sin límite",
+          "note": "Hasta que se lo enviarías a un amigo",
+          "minutes": null
+        }
+      ]
+    }
+  }
+}

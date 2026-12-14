@@ -1,0 +1,521 @@
+{
+  "language": "en",
+  "categories": {
+    "form": {
+      "label": "Build",
+      "cards": [
+        {
+          "id": "single-html-tool",
+          "text": "Build a tiny tool that fits in one HTML file"
+        },
+        {
+          "id": "browser-page",
+          "text": "Build a small web page that opens straight in the browser"
+        },
+        {
+          "id": "mobile-page",
+          "text": "Build a small page that feels good on a phone"
+        },
+        {
+          "id": "browser-game",
+          "text": "Build a tiny browser game"
+        },
+        {
+          "id": "random-picker",
+          "text": "Build a random picker"
+        },
+        {
+          "id": "habit-tracker",
+          "text": "Build a habit tracker"
+        },
+        {
+          "id": "timer-page",
+          "text": "Build a timer or countdown page"
+        },
+        {
+          "id": "budget-tool",
+          "text": "Build a spending or budget tracker"
+        },
+        {
+          "id": "todo-page",
+          "text": "Build a to-do list page"
+        },
+        {
+          "id": "flashcards",
+          "text": "Build a flashcard page"
+        },
+        {
+          "id": "quiz-game",
+          "text": "Build a quiz game"
+        },
+        {
+          "id": "group-picker",
+          "text": "Build a random grouper, picker, or roll-call tool"
+        },
+        {
+          "id": "portfolio-page",
+          "text": "Build a personal portfolio page you can click through"
+        },
+        {
+          "id": "card-generator",
+          "text": "Build a card generator"
+        },
+        {
+          "id": "text-tool",
+          "text": "Build a text stats or formatting tool"
+        },
+        {
+          "id": "chart-page",
+          "text": "Build a chart or progress dashboard"
+        },
+        {
+          "id": "searchable-list",
+          "text": "Build a list page with search and filters"
+        },
+        {
+          "id": "template-generator",
+          "text": "Build a template generator"
+        },
+        {
+          "id": "local-notebook",
+          "text": "Build a minimalist local notebook"
+        },
+        {
+          "id": "offline-tool",
+          "text": "Build a small web tool that works offline"
+        },
+        {
+          "id": "calculator",
+          "text": "Build a simple calculator or unit converter"
+        },
+        {
+          "id": "study-planner",
+          "text": "Build a study planner or timetable page"
+        },
+        {
+          "id": "decision-helper",
+          "text": "Build a decision helper page"
+        },
+        {
+          "id": "mood-calendar",
+          "text": "Build a mood calendar page"
+        },
+        {
+          "id": "doodle-board",
+          "text": "Build a doodle or whiteboard page"
+        },
+        {
+          "id": "soundboard",
+          "text": "Build a soundboard page"
+        },
+        {
+          "id": "markdown-preview",
+          "text": "Build a Markdown preview page"
+        },
+        {
+          "id": "interactive-story",
+          "text": "Build an interactive story or text-adventure page"
+        },
+        {
+          "id": "step-explainer",
+          "text": "Build an interactive page that walks through a small idea step by step"
+        },
+        {
+          "id": "scoreboard",
+          "text": "Build a group scoreboard page"
+        },
+        {
+          "id": "drag-list",
+          "text": "Build a drag-and-drop list page"
+        },
+        {
+          "id": "share-link",
+          "text": "Build a page that can share its result with a link"
+        }
+      ]
+    },
+    "spark": {
+      "label": "Problem",
+      "cards": [
+        {
+          "id": "messy-desktop",
+          "text": "I can never find files on my desktop"
+        },
+        {
+          "id": "club-signup",
+          "text": "our club sign-up sheet is always a mess"
+        },
+        {
+          "id": "vocabulary-habit",
+          "text": "I can't stick with vocabulary practice"
+        },
+        {
+          "id": "what-to-eat",
+          "text": "I never know what to eat"
+        },
+        {
+          "id": "notes-never-reviewed",
+          "text": "I never look at my class notes again"
+        },
+        {
+          "id": "homework-last-night",
+          "text": "I always leave homework until the last night"
+        },
+        {
+          "id": "class-schedule",
+          "text": "I can never remember where my classes are"
+        },
+        {
+          "id": "group-project-time",
+          "text": "our group project never finds a time that works"
+        },
+        {
+          "id": "pocket-money",
+          "text": "my pocket money is gone before I notice"
+        },
+        {
+          "id": "forget-books",
+          "text": "I forget books a couple of days after finishing them"
+        },
+        {
+          "id": "forget-water",
+          "text": "I go whole days without remembering to drink water"
+        },
+        {
+          "id": "presentation-blank",
+          "text": "I freeze on the first slide of a presentation"
+        },
+        {
+          "id": "always-forget-things",
+          "text": "I always leave the house without something I need"
+        },
+        {
+          "id": "weekly-review",
+          "text": "I never know what to write in a weekly review"
+        },
+        {
+          "id": "weekend-plans",
+          "text": "my friends and I can never decide where to go at the weekend"
+        },
+        {
+          "id": "phone-scrolling",
+          "text": "I reach for my phone the moment I have free time"
+        },
+        {
+          "id": "skill-start",
+          "text": "I want to learn a new skill but don't know where to begin"
+        },
+        {
+          "id": "gift-idea",
+          "text": "I want to buy a friend a gift but have no idea what"
+        },
+        {
+          "id": "room-tidy",
+          "text": "I want to tidy my room but don't know where to start"
+        },
+        {
+          "id": "group-notes",
+          "text": "nobody ever writes down what our group decides"
+        },
+        {
+          "id": "wake-up-early",
+          "text": "I want to wake up early but always hit snooze"
+        },
+        {
+          "id": "personal-homepage",
+          "text": "I want a personal homepage but can't write code"
+        },
+        {
+          "id": "photo-overload",
+          "text": "my phone is packed with photos I can never find"
+        },
+        {
+          "id": "exam-focus",
+          "text": "I never know what actually matters when I revise"
+        },
+        {
+          "id": "writing-start",
+          "text": "I can never get the first sentence of an essay out"
+        },
+        {
+          "id": "explain-tech-to-family",
+          "text": "I can't explain phone features to my family clearly"
+        },
+        {
+          "id": "duty-roster",
+          "text": "nobody in class checks the duty roster"
+        },
+        {
+          "id": "mood-tracking",
+          "text": "when I feel low I can't tell what caused it"
+        },
+        {
+          "id": "too-many-plans",
+          "text": "I make lots of plans and finish none of them"
+        },
+        {
+          "id": "places-visited",
+          "text": "I want to remember the places I've been but keep forgetting"
+        },
+        {
+          "id": "anonymous-questions",
+          "text": "people in my class are too shy to ask questions out loud"
+        },
+        {
+          "id": "exercise-motivation",
+          "text": "I want to exercise but keep making excuses"
+        },
+        {
+          "id": "countdown-pressure",
+          "text": "exams are close but I keep thinking there's plenty of time"
+        },
+        {
+          "id": "study-materials",
+          "text": "my online course materials pile up and I can't find the key parts"
+        },
+        {
+          "id": "stage-fright",
+          "text": "I get so nervous on stage that I forget my lines"
+        },
+        {
+          "id": "saved-quotes",
+          "text": "I save quotes everywhere and never read them again"
+        },
+        {
+          "id": "no-study-flow",
+          "text": "I waste ages every time I try to start studying"
+        },
+        {
+          "id": "birthday-surprise",
+          "text": "I want to plan a birthday surprise for my family but have no clue"
+        },
+        {
+          "id": "takeout-spending",
+          "text": "my takeout spending keeps creeping up"
+        },
+        {
+          "id": "revision-plan",
+          "text": "I make revision plans and never follow them"
+        }
+      ]
+    },
+    "constraint": {
+      "label": "One rule",
+      "cards": [
+        {
+          "id": "one-html-file",
+          "text": "Use only one HTML file that opens with a double-click"
+        },
+        {
+          "id": "no-libraries",
+          "text": "Don't install any third-party libraries or frameworks"
+        },
+        {
+          "id": "local-storage-only",
+          "text": "Store data only in the browser — no database"
+        },
+        {
+          "id": "data-stays-local",
+          "text": "Keep all data on the local device — no uploads"
+        },
+        {
+          "id": "three-sections-max",
+          "text": "Use at most three screens or sections"
+        },
+        {
+          "id": "one-core-feature",
+          "text": "Build just one core feature — cut every other idea"
+        },
+        {
+          "id": "works-on-phone",
+          "text": "It has to work properly on a phone"
+        },
+        {
+          "id": "one-main-button",
+          "text": "Include one button that completes the whole core action"
+        },
+        {
+          "id": "one-click-reset",
+          "text": "Include a one-click clear or reset control"
+        },
+        {
+          "id": "offline-first",
+          "text": "It must still open and work with no internet"
+        },
+        {
+          "id": "under-200-lines",
+          "text": "Keep the whole project under 200 lines of code"
+        },
+        {
+          "id": "no-image-assets",
+          "text": "Use no image files — only text, color, and emoji"
+        },
+        {
+          "id": "sample-data",
+          "text": "Show sample data on first open so it makes sense right away"
+        },
+        {
+          "id": "empty-state",
+          "text": "When there's no data, show users what to do next"
+        },
+        {
+          "id": "enter-shortcut",
+          "text": "The main action must work by pressing Enter"
+        },
+        {
+          "id": "copy-or-download",
+          "text": "Include a way to copy or download the result"
+        },
+        {
+          "id": "no-login",
+          "text": "No login, no sign-up"
+        },
+        {
+          "id": "first-use-fast",
+          "text": "A new user should finish their first action within 30 seconds"
+        },
+        {
+          "id": "delightful-detail",
+          "text": "Add one small detail that makes people smile"
+        },
+        {
+          "id": "projector-friendly",
+          "text": "Make it readable on a classroom or meeting-room projector"
+        },
+        {
+          "id": "one-sentence-pitch",
+          "text": "Be able to explain it to a friend in one sentence"
+        },
+        {
+          "id": "bilingual-interface",
+          "text": "It must support both English and Chinese interfaces"
+        },
+        {
+          "id": "one-screen-controls",
+          "text": "Keep every button on one screen — no page switching"
+        },
+        {
+          "id": "progress-indicator",
+          "text": "Show a progress bar, completion rate, or remaining count"
+        },
+        {
+          "id": "undo",
+          "text": "Include an undo action for the last step"
+        },
+        {
+          "id": "remember-input",
+          "text": "Remember what the user entered last time"
+        },
+        {
+          "id": "max-three-inputs",
+          "text": "Ask for no more than three inputs"
+        },
+        {
+          "id": "no-api-key",
+          "text": "The core feature must work without any API key"
+        },
+        {
+          "id": "free-tools-only",
+          "text": "Use only free tools and services"
+        },
+        {
+          "id": "three-different-approaches",
+          "text": "Come up with three different approaches before picking your favorite"
+        },
+        {
+          "id": "three-word-name",
+          "text": "Give the project a name of at most three words"
+        },
+        {
+          "id": "one-accent-color",
+          "text": "Pick one main color and let every other color play a supporting role"
+        },
+        {
+          "id": "no-popups",
+          "text": "No pop-ups or modal interruptions"
+        },
+        {
+          "id": "live-preview",
+          "text": "Update the result instantly as the input changes"
+        },
+        {
+          "id": "random-button",
+          "text": "Include a random button that can surprise the user"
+        },
+        {
+          "id": "keyboard-only",
+          "text": "The main task must be doable with the keyboard alone"
+        },
+        {
+          "id": "big-buttons",
+          "text": "Buttons and text must be big enough to tap on a phone without zooming"
+        },
+        {
+          "id": "fun-first-open",
+          "text": "On first open, show one obvious button people will want to press"
+        },
+        {
+          "id": "name-tagline-input",
+          "text": "Let the user type a name or title and see it appear in the result right away"
+        },
+        {
+          "id": "no-scroll-blank",
+          "text": "Keep the first screen free of big empty areas — show the core feature right away"
+        }
+      ]
+    },
+    "time": {
+      "label": "Time limit",
+      "cards": [
+        {
+          "id": "15-min",
+          "text": "15 min",
+          "note": "Try a tiny experiment first",
+          "minutes": 15
+        },
+        {
+          "id": "30-min",
+          "text": "30 min",
+          "note": "Get a tiny prototype",
+          "minutes": 30
+        },
+        {
+          "id": "45-min",
+          "text": "45 min",
+          "note": "One focus sprint",
+          "minutes": 45
+        },
+        {
+          "id": "60-min",
+          "text": "60 min",
+          "note": "First working version",
+          "minutes": 60
+        },
+        {
+          "id": "90-min",
+          "text": "90 min",
+          "note": "One solid build",
+          "minutes": 90
+        },
+        {
+          "id": "120-min",
+          "text": "120 min",
+          "note": "A two-hour mini build",
+          "minutes": 120
+        },
+        {
+          "id": "180-min",
+          "text": "180 min",
+          "note": "A half-day build",
+          "minutes": 180
+        },
+        {
+          "id": "unlimited",
+          "text": "No limit",
+          "note": "Until you'd send it to a friend",
+          "minutes": null
+        }
+      ]
+    }
+  }
+}

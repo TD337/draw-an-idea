@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="抽个灵感：给想用 AI 做项目、但还没灵感的人准备的创意卡牌。抽四张牌，把四个不相关的词撞成一个让你想动手的小项目。">
+  <meta name="theme-color" content="#faf8f3">
+  <title>抽个灵感 · 给想用 AI 做项目、却没灵感的人</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <div class="topbar">
+      <div class="lang-switch" id="lang-switch" role="group" aria-label="切换语言">
+        <svg class="lang-switch__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M3 12h18"/>
+          <ellipse cx="12" cy="12" rx="4.2" ry="9"/>
+        </svg>
+        <button class="lang-btn" type="button" data-lang="zh" aria-label="中文" aria-pressed="true">中文</button>
+        <button class="lang-btn" type="button" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+        <button class="lang-btn" type="button" data-lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+        <button class="lang-btn" type="button" data-lang="ru" aria-label="Русский" aria-pressed="false">RU</button>
+        <button class="lang-btn" type="button" data-lang="es" aria-label="Español" aria-pressed="false">ES</button>
+      </div>
+    </div>
+
+    <header class="hero">
+      <div class="hero__main">
+        <p class="eyebrow" data-i18n="eyebrow">给想用 AI 做项目、但还没灵感的人</p>
+        <h1 class="hero__title" id="brand-title">抽个<span class="highlight">灵感</span><span class="hero__spark" aria-hidden="true">✦</span></h1>
+        <p class="hero__lead" data-i18n="lead">灵感不是等来的。抽四张牌，撞出一个让你想动手的小项目。</p>
+      </div>
+
+      <aside class="howto" aria-label="玩法" data-i18n-aria="howtoAria">
+        <h2 class="howto__title" data-i18n="howtoTitle">怎么玩</h2>
+        <ol class="howto__list">
+          <li data-i18n="howtoStep1">抽四张牌，撞出一个项目灵感</li>
+          <li data-i18n="howtoStep2">锁定有感觉的词，换掉其余的</li>
+          <li data-i18n="howtoStep3">多换几组，直到有一组让你心里一动</li>
+        </ol>
+      </aside>
+    </header>
+
+    <main>
+      <section class="task-panel" aria-labelledby="task-title">
+        <div class="task-panel__head">
+          <h2 id="task-title" class="section-title" data-i18n="taskTitle">你的项目灵感</h2>
+          <span class="task-panel__date" id="today-date"></span>
+        </div>
+        <p class="task-panel__text" id="task-text" aria-live="polite"></p>
+        <div class="task-panel__actions">
+          <button class="chip-btn" id="favorite-btn" type="button" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4V4Z"/></svg>
+            <span id="favorite-btn-label">收藏这个灵感</span>
+          </button>
+          <button class="chip-btn" id="copy-btn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+            <span data-i18n="copyTask">复制灵感</span>
+          </button>
+          <button class="chip-btn" id="link-btn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l2-2a5 5 0 0 0-7.07-7.07l-1.1 1.1"/><path d="M14 11a5 5 0 0 0-7.07 0l-2 2a5 5 0 0 0 7.07 7.07l1.1-1.1"/></svg>
+            <span data-i18n="copyLink">复制链接</span>
+          </button>
+          <button class="chip-btn" id="share-btn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 15-4.5-4.5L7 20"/></svg>
+            <span data-i18n="shareImage">保存为图片</span>
+          </button>
+        </div>
+        <p class="inspiration-tip" data-i18n="inspirationTip">灵感不是一次到位的：越不搭的组合，越可能藏着好点子。多换几组，直到有一组让你想说「等等，这个好像真能做」。</p>
+      </section>
+
+      <section class="cards-section" aria-label="灵感卡牌" data-i18n-aria="cardsAria">
+        <div class="cards" id="cards"></div>
+        <div class="draw-controls">
+          <button class="btn btn--primary" id="draw-btn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.7"/><path d="M20 5v6h-6"/></svg>
+            <span data-i18n="drawAgain">再撞一组</span>
+          </button>
+          <button class="btn btn--secondary" id="daily-btn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="M19 16v4M17 18h4"/></svg>
+            <span data-i18n="dailyDraw">今日一签</span>
+          </button>
+          <button class="btn btn--text" id="unlock-btn" type="button" data-i18n="unlockAll" hidden>全部解锁</button>
+        </div>
+        <p class="hint" data-i18n="hint">点卡片右上角锁定喜欢的词，锁定的卡会留着；点「换一张」只替换那一张。</p>
+      </section>
+
+      <section class="timer-panel" id="timer-panel" aria-labelledby="timer-title">
+        <div class="timer-panel__info">
+          <h2 id="timer-title" class="section-title" data-i18n="timerTitle">限时挑战</h2>
+          <p class="timer-panel__sub" id="timer-sub"></p>
+        </div>
+        <div class="timer-panel__clock" id="timer-clock" role="timer" aria-live="off">10:00</div>
+        <div class="timer-panel__actions">
+          <button class="btn btn--timer" id="timer-toggle" type="button">开始计时</button>
+          <button class="btn btn--ghost" id="timer-reset" type="button" data-i18n="timerReset">重置</button>
+        </div>
+        <p class="timer-panel__status" id="timer-status" aria-live="polite"></p>
+      </section>
+
+      <section class="favorites" id="favorites-section" aria-labelledby="favorites-title" hidden>
+        <div class="favorites__head">
+          <h2 id="favorites-title" class="section-title"><span data-i18n="favoritesTitle">我的收藏</span> <span class="count-badge" id="favorites-count">0</span></h2>
+        </div>
+        <ul class="favorites__list" id="favorites-list"></ul>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">这个页面需要开启 JavaScript 才能抽卡。 / This page needs JavaScript to draw cards.</p></noscript>
+
+  <script src="i18n.js"></script>
+  <script src="deck.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,521 @@
+{
+  "language": "zh",
+  "categories": {
+    "form": {
+      "label": "做成什么",
+      "cards": [
+        {
+          "id": "single-html-tool",
+          "text": "做一个只有一个 HTML 文件的小工具"
+        },
+        {
+          "id": "browser-page",
+          "text": "做一个打开浏览器就能用的小网页"
+        },
+        {
+          "id": "mobile-page",
+          "text": "做一个在手机上也很顺手的小页面"
+        },
+        {
+          "id": "browser-game",
+          "text": "做一个浏览器小游戏"
+        },
+        {
+          "id": "random-picker",
+          "text": "做一个随机选择器"
+        },
+        {
+          "id": "habit-tracker",
+          "text": "做一个打卡或习惯追踪页面"
+        },
+        {
+          "id": "timer-page",
+          "text": "做一个计时器或倒计时页面"
+        },
+        {
+          "id": "budget-tool",
+          "text": "做一个记账或预算小工具"
+        },
+        {
+          "id": "todo-page",
+          "text": "做一个待办清单页面"
+        },
+        {
+          "id": "flashcards",
+          "text": "做一个学习卡片或抽认卡网页"
+        },
+        {
+          "id": "quiz-game",
+          "text": "做一个问答或测验小游戏"
+        },
+        {
+          "id": "group-picker",
+          "text": "做一个随机分组、抽签或点名工具"
+        },
+        {
+          "id": "portfolio-page",
+          "text": "做一个能切换展示作品的个人作品页"
+        },
+        {
+          "id": "card-generator",
+          "text": "做一个卡片生成器"
+        },
+        {
+          "id": "text-tool",
+          "text": "做一个文本统计或格式化工具"
+        },
+        {
+          "id": "chart-page",
+          "text": "做一个数据图表或进度看板"
+        },
+        {
+          "id": "searchable-list",
+          "text": "做一个带搜索和筛选的清单页面"
+        },
+        {
+          "id": "template-generator",
+          "text": "做一个模板生成器"
+        },
+        {
+          "id": "local-notebook",
+          "text": "做一个极简的本地记录本"
+        },
+        {
+          "id": "offline-tool",
+          "text": "做一个能离线使用的网页小工具"
+        },
+        {
+          "id": "calculator",
+          "text": "做一个简单计算器或单位换算器"
+        },
+        {
+          "id": "study-planner",
+          "text": "做一个学习计划或课程表页面"
+        },
+        {
+          "id": "decision-helper",
+          "text": "做一个帮人做决定的页面"
+        },
+        {
+          "id": "mood-calendar",
+          "text": "做一个心情日历页面"
+        },
+        {
+          "id": "doodle-board",
+          "text": "做一个在线涂鸦或白板页面"
+        },
+        {
+          "id": "soundboard",
+          "text": "做一个声音按钮或简易音效页面"
+        },
+        {
+          "id": "markdown-preview",
+          "text": "做一个 Markdown 预览页面"
+        },
+        {
+          "id": "interactive-story",
+          "text": "做一个互动故事或文字冒险页面"
+        },
+        {
+          "id": "step-explainer",
+          "text": "做一个能一步一步演示小知识的互动页面"
+        },
+        {
+          "id": "scoreboard",
+          "text": "做一个小组计分板页面"
+        },
+        {
+          "id": "drag-list",
+          "text": "做一个能拖拽排序的清单页面"
+        },
+        {
+          "id": "share-link",
+          "text": "做一个能把结果生成分享链接的小页面"
+        }
+      ]
+    },
+    "spark": {
+      "label": "解决什么",
+      "cards": [
+        {
+          "id": "messy-desktop",
+          "text": "我总找不到桌面上的文件"
+        },
+        {
+          "id": "club-signup",
+          "text": "社团报名表总是统计错"
+        },
+        {
+          "id": "vocabulary-habit",
+          "text": "我背单词总是坚持不下来"
+        },
+        {
+          "id": "what-to-eat",
+          "text": "我每天都不知道吃什么"
+        },
+        {
+          "id": "notes-never-reviewed",
+          "text": "课堂笔记记完就再也没看过"
+        },
+        {
+          "id": "homework-last-night",
+          "text": "作业总是拖到最后一晚才写"
+        },
+        {
+          "id": "class-schedule",
+          "text": "课表总是记不住，也找不到"
+        },
+        {
+          "id": "group-project-time",
+          "text": "小组作业总是约不齐时间"
+        },
+        {
+          "id": "pocket-money",
+          "text": "零花钱不知不觉就花完了"
+        },
+        {
+          "id": "forget-books",
+          "text": "读完的书过两天就忘光了"
+        },
+        {
+          "id": "forget-water",
+          "text": "经常一整天都忘了喝水"
+        },
+        {
+          "id": "presentation-blank",
+          "text": "做展示的时候不知道第一页写什么"
+        },
+        {
+          "id": "always-forget-things",
+          "text": "出门总是忘带东西"
+        },
+        {
+          "id": "weekly-review",
+          "text": "每周复盘不知道写什么"
+        },
+        {
+          "id": "weekend-plans",
+          "text": "周末和朋友出去玩总是定不下来去哪"
+        },
+        {
+          "id": "phone-scrolling",
+          "text": "一有空就不自觉刷手机"
+        },
+        {
+          "id": "skill-start",
+          "text": "想学一项新技能，但不知道先学什么"
+        },
+        {
+          "id": "gift-idea",
+          "text": "想送朋友礼物，但完全没有主意"
+        },
+        {
+          "id": "room-tidy",
+          "text": "想整理房间，但不知道从哪里开始"
+        },
+        {
+          "id": "group-notes",
+          "text": "小组讨论的结论总是没人记下来"
+        },
+        {
+          "id": "wake-up-early",
+          "text": "想早起，但总是按掉闹钟继续睡"
+        },
+        {
+          "id": "personal-homepage",
+          "text": "想做个个人主页，但不会写代码"
+        },
+        {
+          "id": "photo-overload",
+          "text": "手机里的照片越存越多，根本找不到"
+        },
+        {
+          "id": "exam-focus",
+          "text": "复习时不知道哪些才是重点"
+        },
+        {
+          "id": "writing-start",
+          "text": "写作文时总是挤不出开头"
+        },
+        {
+          "id": "explain-tech-to-family",
+          "text": "教家里人用手机功能总是说不清"
+        },
+        {
+          "id": "duty-roster",
+          "text": "班里的值日表总是没人看"
+        },
+        {
+          "id": "mood-tracking",
+          "text": "情绪不好的时候，我说不清是为什么"
+        },
+        {
+          "id": "too-many-plans",
+          "text": "计划列了一堆，最后一项也没完成"
+        },
+        {
+          "id": "places-visited",
+          "text": "想记住自己去过哪些地方，总是忘"
+        },
+        {
+          "id": "anonymous-questions",
+          "text": "班里有人不好意思当面提问题"
+        },
+        {
+          "id": "exercise-motivation",
+          "text": "想运动，但总是给自己找借口"
+        },
+        {
+          "id": "countdown-pressure",
+          "text": "考试快到了，但我总觉得时间还有很多"
+        },
+        {
+          "id": "study-materials",
+          "text": "网课资料越存越多，找重点像大海捞针"
+        },
+        {
+          "id": "stage-fright",
+          "text": "上台展示的时候总是紧张到忘词"
+        },
+        {
+          "id": "saved-quotes",
+          "text": "喜欢的句子收藏了到处都有，但从来不看"
+        },
+        {
+          "id": "no-study-flow",
+          "text": "每次开始学习前都要磨蹭半天"
+        },
+        {
+          "id": "birthday-surprise",
+          "text": "想给家人准备生日惊喜，但没头绪"
+        },
+        {
+          "id": "takeout-spending",
+          "text": "外卖花销不知不觉越来越多"
+        },
+        {
+          "id": "revision-plan",
+          "text": "复习计划做了一堆，但从来没执行过"
+        }
+      ]
+    },
+    "constraint": {
+      "label": "加个限制",
+      "cards": [
+        {
+          "id": "one-html-file",
+          "text": "只能用一个 HTML 文件完成，双击就能打开"
+        },
+        {
+          "id": "no-libraries",
+          "text": "不能安装任何第三方库或框架"
+        },
+        {
+          "id": "local-storage-only",
+          "text": "只能把数据存在浏览器本地，不能连数据库"
+        },
+        {
+          "id": "data-stays-local",
+          "text": "数据不能上传，只能保存在本机"
+        },
+        {
+          "id": "three-sections-max",
+          "text": "界面最多只有三个页面或三个区域"
+        },
+        {
+          "id": "one-core-feature",
+          "text": "只做一个核心功能，其他想法全部砍掉"
+        },
+        {
+          "id": "works-on-phone",
+          "text": "必须能在手机上正常使用"
+        },
+        {
+          "id": "one-main-button",
+          "text": "必须有一个按钮能一键完成核心操作"
+        },
+        {
+          "id": "one-click-reset",
+          "text": "必须支持一键清空或重置"
+        },
+        {
+          "id": "offline-first",
+          "text": "断网后也要能打开使用"
+        },
+        {
+          "id": "under-200-lines",
+          "text": "代码总量控制在 200 行以内"
+        },
+        {
+          "id": "no-image-assets",
+          "text": "不能使用图片素材，只能用文字、颜色和 emoji"
+        },
+        {
+          "id": "sample-data",
+          "text": "第一次打开就要有示例数据，让人一看就懂"
+        },
+        {
+          "id": "empty-state",
+          "text": "没有数据时，要告诉用户下一步该做什么"
+        },
+        {
+          "id": "enter-shortcut",
+          "text": "必须支持按 Enter 完成主要操作"
+        },
+        {
+          "id": "copy-or-download",
+          "text": "必须有一个复制或下载结果的方式"
+        },
+        {
+          "id": "no-login",
+          "text": "不能有登录或注册"
+        },
+        {
+          "id": "first-use-fast",
+          "text": "新用户 30 秒内要能完成第一次操作"
+        },
+        {
+          "id": "delightful-detail",
+          "text": "必须有一个让人会心一笑的小细节"
+        },
+        {
+          "id": "projector-friendly",
+          "text": "必须适合在教室或会议室的投影上展示"
+        },
+        {
+          "id": "one-sentence-pitch",
+          "text": "必须能用一句话向朋友介绍清楚"
+        },
+        {
+          "id": "bilingual-interface",
+          "text": "必须同时支持中文和英文界面"
+        },
+        {
+          "id": "one-screen-controls",
+          "text": "所有按钮必须放在同一个屏幕上，不许跳页"
+        },
+        {
+          "id": "progress-indicator",
+          "text": "必须显示进度条、完成度或剩余数量"
+        },
+        {
+          "id": "undo",
+          "text": "必须支持撤销上一步操作"
+        },
+        {
+          "id": "remember-input",
+          "text": "必须记住用户上次输入的内容"
+        },
+        {
+          "id": "max-three-inputs",
+          "text": "用户输入项最多三个"
+        },
+        {
+          "id": "no-api-key",
+          "text": "不需要任何 API Key 就能体验核心功能"
+        },
+        {
+          "id": "free-tools-only",
+          "text": "只能使用免费工具和服务"
+        },
+        {
+          "id": "three-different-approaches",
+          "text": "必须先想出三个不同的做法，再选一个最喜欢的"
+        },
+        {
+          "id": "three-word-name",
+          "text": "项目名称最多三个词"
+        },
+        {
+          "id": "one-accent-color",
+          "text": "主色只能选一种，其他颜色都做配角"
+        },
+        {
+          "id": "no-popups",
+          "text": "不能出现任何弹窗或弹窗广告"
+        },
+        {
+          "id": "live-preview",
+          "text": "输入内容变化时，结果要立刻更新"
+        },
+        {
+          "id": "random-button",
+          "text": "必须有一个随机按钮，能给出意想不到的结果"
+        },
+        {
+          "id": "keyboard-only",
+          "text": "只靠键盘也能完成主要操作"
+        },
+        {
+          "id": "big-buttons",
+          "text": "按钮和文字必须够大，手机上不用放大就能点"
+        },
+        {
+          "id": "fun-first-open",
+          "text": "第一次打开时，必须有一个让人想点一下的主按钮"
+        },
+        {
+          "id": "name-tagline-input",
+          "text": "必须让用户输入一个名字或标题，并立刻看到它出现在结果里"
+        },
+        {
+          "id": "no-scroll-blank",
+          "text": "首屏不能有大片空白，打开就能看到核心功能"
+        }
+      ]
+    },
+    "time": {
+      "label": "限时多久",
+      "cards": [
+        {
+          "id": "15-min",
+          "text": "15 分钟",
+          "note": "先试一个小实验",
+          "minutes": 15
+        },
+        {
+          "id": "30-min",
+          "text": "30 分钟",
+          "note": "搭出一个小雏形",
+          "minutes": 30
+        },
+        {
+          "id": "45-min",
+          "text": "45 分钟",
+          "note": "一次专注冲刺",
+          "minutes": 45
+        },
+        {
+          "id": "60-min",
+          "text": "60 分钟",
+          "note": "做出第一版",
+          "minutes": 60
+        },
+        {
+          "id": "90-min",
+          "text": "90 分钟",
+          "note": "一鼓作气做完",
+          "minutes": 90
+        },
+        {
+          "id": "120-min",
+          "text": "120 分钟",
+          "note": "一个下午的小项目",
+          "minutes": 120
+        },
+        {
+          "id": "180-min",
+          "text": "180 分钟",
+          "note": "半天做出成品",
+          "minutes": 180
+        },
+        {
+          "id": "unlimited",
+          "text": "不限时",
+          "note": "做到能发给朋友用",
+          "minutes": null
+        }
+      ]
+    }
+  }
+}
